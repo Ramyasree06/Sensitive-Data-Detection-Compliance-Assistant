@@ -1,0 +1,11 @@
+EmployeeID,Name,Email,Phone,PAN,Aadhaar,BankIFSC,CreditCard,Notes
+EMP10001,Arun Kumar,arun.kumar@company.com,9876543210,ABCPD1234E,1234 5678 9123,HDFC0001234,4111111111111111,Confidential - salary revision pending
+EMP10002,Divya Priya,divya.priya@company.com,9123456780,BXYZP5678F,2345 6789 1234,ICIC0005678,5500005555555559,Internal use only - performance review
+EMP10003,Karthik Raja,karthik.raja@company.com,9988776655,CDEFP4321G,3456 7890 1235,SBIN0009876,340000000000009,Trade secret - product roadmap access
+EMP10004,Meena Sundaram,meena.s@company.com,9876501234,DEFGP1122H,4567 8901 2346,AXIS0004321,6011000000000004,Proprietary - client contract details
+EMP10005,Vignesh Iyer,vignesh.iyer@company.com,9012345678,EFGHP3344I,5678 9012 3457,KKBK0007654,5105105105105100,Restricted - security clearance level 3
+EMP10006,Priya Lakshmi,priya.lakshmi@company.com,9765432109,FGHIP5566J,6789 0123 4568,PUNB0002345,4222222222222,do not distribute - board meeting notes
+EMP10007,Suresh Babu,suresh.babu@company.com,9654321098,GHIJP7788K,7890 1234 5679,UBIN0008765,378282246310005,Confidential business information regarding merger
+EMP10008,Anitha Rani,anitha.rani@company.com,9543210987,HIJKP9900L,8901 2345 6780,IDIB0003456,371449635398431,NDA covers this employee record - classified
+EMP10009,Ramesh Chandra,ramesh.chandra@company.com,9432109876,IJKLP1234M,9012 3456 7891,CNRB0009012,6011111111111117,api_key: sk-liveTEST9876543210abcd
+EMP10010,Lakshmi Narayan,lakshmi.narayan@company.com,9321098765,JKLMP5678N,0123 4567 8912,BARB0765432,3530111333300000,password: TestPass@2026 - internal system access
